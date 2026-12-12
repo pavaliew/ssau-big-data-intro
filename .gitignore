@@ -33,6 +33,8 @@ logs/
 spark-warehouse/
 metastore_db/
 derby.log
+!java_result.parquet
+!python_result.parquet
 
 # === IDE и ОС ===
 .idea/
