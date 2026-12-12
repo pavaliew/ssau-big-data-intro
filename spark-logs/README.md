@@ -1,4 +1,4 @@
-# Spark Logs Analysis (ЛР № 4)
+# Spark Logs Analysis
 
 Генерация синтетического датасета логов (1 000 000 записей) и выполнение 4 аналитических запросов средствами Apache Spark (`pyspark`) с интеграцией HDFS и YARN.
 
