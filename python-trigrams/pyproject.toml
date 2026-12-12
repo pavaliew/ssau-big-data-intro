@@ -1,0 +1,14 @@
+[project]
+name = "python-trigrams"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sqtell1te", email = "pavaliew.71a@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+python-trigrams = "python_trigrams:main"
+

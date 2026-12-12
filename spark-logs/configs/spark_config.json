@@ -1,0 +1,8 @@
+{
+  "app_name": "Lab4-Spark-Logs-Analysis",
+  "master": "yarn",
+  "input_path": "hdfs://localhost:9000/lab4/input/logs.csv",
+  "since_date": "2026-11-15 00:00:00",
+  "success_status": "SUCCESS",
+  "ui_port": 4040
+}

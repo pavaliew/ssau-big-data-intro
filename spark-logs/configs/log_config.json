@@ -1,0 +1,46 @@
+{
+  "num_rows": 1000000,
+  "output_file": "logs/logs.csv",
+  "seed": 42,
+  "batch_size": 50000,
+  "start_date": "2026-11-01 00:00:00",
+  "days_range": 30,
+  "users": [
+    "alice",
+    "bob",
+    "charlie",
+    "diana",
+    "eve",
+    "frank",
+    "grace",
+    "heidi",
+    "ivan",
+    "judy"
+  ],
+  "actions": [
+    "LOGIN",
+    "LOGOUT",
+    "READ",
+    "WRITE",
+    "DELETE",
+    "UPLOAD",
+    "DOWNLOAD"
+  ],
+  "resources": [
+    "/api/users",
+    "/api/orders",
+    "/api/reports",
+    "/files/archive.zip",
+    "/files/dataset.parquet",
+    "/admin/settings",
+    "/auth/token",
+    "/db/query"
+  ],
+  "results": [
+    "SUCCESS",
+    "DENIED",
+    "ERROR",
+    "TIMEOUT"
+  ],
+  "result_weights": [0.75, 0.12, 0.08, 0.05]
+}

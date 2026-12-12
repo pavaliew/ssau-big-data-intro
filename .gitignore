@@ -1,0 +1,43 @@
+# === Java / Maven / Gradle ===
+target/
+build/
+out/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# === Python / uv ===
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Spark / Hadoop / тяжёлые данные ===
+logs/
+*.csv
+*.parquet
+*.orc
+*.avro
+*.log
+*.tmp
+spark-warehouse/
+metastore_db/
+derby.log
+
+# === IDE и ОС ===
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

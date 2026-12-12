@@ -1,0 +1,1951 @@
+Windows PowerShell
+(C) Корпорация Майкрософт (Microsoft Corporation). Все права защищены.
+
+Установите последнюю версию PowerShell для новых функций и улучшения! https://aka.ms/PSWindows
+
+PS C:\Users\paval> D:
+PS D:\> ls
+
+
+    Каталог: D:\
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        13.04.2025     17:24                contest
+d-----        28.04.2026     11:55                Haskell
+d-----        13.11.2026     18:57                hdp
+d-----        20.09.2023      2:10                Huawei Share
+d-----        03.12.2026     19:29                IDE's and Dev Programs
+d-----        15.10.2026     23:48                javafx-sdk-25.0.4
+d-----        21.10.2026     19:57                KDA_QNX
+d-----        04.12.2026     14:05                Notes
+d-----        28.11.2026     16:25                paval
+d-----        04.07.2025     15:13                Sobes
+d-----        27.11.2026      2:53                Studying
+d-----        21.10.2026     18:45                TD_Momentics
+d-----        04.12.2026     19:30                test_data
+d-----        13.11.2026     20:08                tmp
+d-----        21.10.2026     18:44                Tools
+d-----        26.09.2024     18:29                videoanalytics-in-infrastructure
+d-----        15.04.2026     18:31                Work
+d-----        25.11.2026     21:13                WUDownloadCache
+d-----        05.06.2026     18:37                Загрузки
+-a----        07.03.2025     17:52      661908606 2025-02-26 19-09-31.mkv
+-a----        07.03.2025     17:20      495381193 2025-03-03 18-00-44.mkv
+-a----        17.11.2026      3:47           2356 crypt_task.bat
+-a----        28.11.2024     15:09        1105600 dc-wikia-data.csv
+-a----        17.11.2026      4:04             51 doc_1.txt
+-a----        17.11.2026     18:10            147 doc_1.txt.sig
+-a----        21.10.2026     19:50      709233926 qnx_momentics.rar
+-a----        05.05.2023     10:39            894 README.md
+-a----        05.05.2023     10:39          26485 README_kpda2020a.html
+-a----        19.06.2025     17:46        1053752 sessions_data.csv
+-a----        10.06.2025     10:40     2604757571 День 2. Исходник.mkv
+-a----        09.04.2025      5:04       34480410 Правки_тех_отчёт (2).docx
+
+
+PS D:\> cd .\hdp\
+PS D:\hdp> cd .\hadoop-3.2.2\
+PS D:\hdp\hadoop-3.2.2> ls
+
+
+    Каталог: D:\hdp\hadoop-3.2.2
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        13.11.2026     18:57                bin
+d-----        13.11.2026     18:57                etc
+d-----        13.11.2026     18:57                include
+d-----        13.11.2026     18:57                lib
+d-----        13.11.2026     18:57                libexec
+d-----        13.11.2026     18:57                logs
+d-----        13.11.2026     18:57                sbin
+d-----        13.11.2026     19:01                share
+d-----        13.11.2026     19:01                yarn
+-a----        05.12.2020     19:09         150569 LICENSE.txt
+-a----        05.12.2020     19:09          21943 NOTICE.txt
+-a----        05.12.2020     19:09           1361 README.txt
+
+
+PS D:\hdp\hadoop-3.2.2> cd bin
+PS D:\hdp\hadoop-3.2.2\bin> ls
+
+
+    Каталог: D:\hdp\hadoop-3.2.2\bin
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        02.04.2025     22:23                false
+d-----        13.11.2026     18:57                orig
+-a----        29.05.2018      0:34         160127 container-executor
+-a----        29.05.2018      0:34           6488 hadoop
+-a----        29.05.2018      0:34           8514 hadoop.cmd
+-a----        13.11.2026     20:30          96256 hadoop.dll
+-a----        29.05.2018      0:34          17113 hadoop.exp
+-a----        29.05.2018      0:34          28808 hadoop.lib
+-a----        29.05.2018      0:34         486400 hadoop.pdb
+-a----        29.05.2018      0:34          12223 hdfs
+-a----        29.05.2018      0:34           7093 hdfs.cmd
+-a----        29.05.2018      0:34          60416 hdfs.dll
+-a----        29.05.2018      0:34           8939 hdfs.exp
+-a----        29.05.2018      0:34          15030 hdfs.lib
+-a----        29.05.2018      0:34         462848 hdfs.pdb
+-a----        29.05.2018      0:34         348186 hdfs_static.lib
+-a----        29.05.2018      0:34          94208 hdfs_static.pdb
+-a----        29.05.2018      0:34        1239386 libwinutils.lib
+-a----        29.05.2018      0:34           5953 mapred
+-a----        29.05.2018      0:34           6094 mapred.cmd
+-a----        03.01.2021     13:54          29184 oom-listener
+-a----        29.05.2018      0:34           1776 rcc
+-a----        29.05.2018      0:34         204075 test-container-executor
+-a----        13.11.2026     20:30         118784 winutils.exe
+-a----        29.05.2018      0:34         896000 winutils.pdb
+-a----        29.05.2018      0:34          13308 yarn
+-a----        29.05.2018      0:34          11054 yarn.cmd
+
+
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -mkdir -p /lab2/input
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+PS D:\hdp\hadoop-3.2.2\bin> ls
+
+
+    Каталог: D:\hdp\hadoop-3.2.2\bin
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        02.04.2025     22:23                false
+d-----        13.11.2026     18:57                orig
+-a----        29.05.2018      0:34         160127 container-executor
+-a----        29.05.2018      0:34           6488 hadoop
+-a----        29.05.2018      0:34           8514 hadoop.cmd
+-a----        13.11.2026     20:30          96256 hadoop.dll
+-a----        29.05.2018      0:34          17113 hadoop.exp
+-a----        29.05.2018      0:34          28808 hadoop.lib
+-a----        29.05.2018      0:34         486400 hadoop.pdb
+-a----        29.05.2018      0:34          12223 hdfs
+-a----        29.05.2018      0:34           7093 hdfs.cmd
+-a----        29.05.2018      0:34          60416 hdfs.dll
+-a----        29.05.2018      0:34           8939 hdfs.exp
+-a----        29.05.2018      0:34          15030 hdfs.lib
+-a----        29.05.2018      0:34         462848 hdfs.pdb
+-a----        29.05.2018      0:34         348186 hdfs_static.lib
+-a----        29.05.2018      0:34          94208 hdfs_static.pdb
+-a----        29.05.2018      0:34        1239386 libwinutils.lib
+-a----        29.05.2018      0:34           5953 mapred
+-a----        29.05.2018      0:34           6094 mapred.cmd
+-a----        03.01.2021     13:54          29184 oom-listener
+-a----        29.05.2018      0:34           1776 rcc
+-a----        29.05.2018      0:34         204075 test-container-executor
+-a----        13.11.2026     20:30         118784 winutils.exe
+-a----        29.05.2018      0:34         896000 winutils.pdb
+-a----        29.05.2018      0:34          13308 yarn
+-a----        29.05.2018      0:34          11054 yarn.cmd
+
+
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+ls: `.': No such file or directory
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls .
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+ls: `.': No such file or directory
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 1 items
+drwxr-xr-x   - paval supergroup          0 2026-12-04 19:39 /lab2
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -put "D:\test_data\test.txt" /lab2/input/test.txt
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/input/
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 1 items
+-rw-r--r--   1 paval supergroup         15 2026-12-04 19:41 /lab2/input/test.txt
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\mapreduce\hadoop-mapreduce-examples-3.2.2.jar wordcount /lab2/input /lab2/output_wc
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+26/12/04 19:43:58 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 19:43:58 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0001
+26/12/04 19:43:59 INFO input.FileInputFormat: Total input files to process : 1
+26/12/04 19:43:59 INFO mapreduce.JobSubmitter: number of splits:1
+26/12/04 19:43:59 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0001
+26/12/04 19:43:59 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/04 19:43:59 INFO conf.Configuration: resource-types.xml not found
+26/12/04 19:43:59 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/04 19:44:00 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0001
+26/12/04 19:44:00 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0001/
+26/12/04 19:44:00 INFO mapreduce.Job: Running job: job_1796398039728_0001
+26/12/04 19:44:11 INFO mapreduce.Job: Job job_1796398039728_0001 running in uber mode : false
+26/12/04 19:44:11 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/04 19:44:19 INFO mapreduce.Job:  map 100% reduce 0%
+26/12/04 19:44:26 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/04 19:44:26 INFO mapreduce.Job: Job job_1796398039728_0001 completed successfully
+26/12/04 19:44:26 INFO mapreduce.Job: Counters: 50
+        File System Counters
+                FILE: Number of bytes read=40
+                FILE: Number of bytes written=473053
+                FILE: Number of read operations=0
+                FILE: Number of large read operations=0
+                FILE: Number of write operations=0
+                HDFS: Number of bytes read=121
+                HDFS: Number of bytes written=22
+                HDFS: Number of read operations=8
+                HDFS: Number of large read operations=0
+                HDFS: Number of write operations=2
+                HDFS: Number of bytes read erasure-coded=0
+        Job Counters
+                Launched map tasks=1
+                Launched reduce tasks=1
+                Data-local map tasks=1
+                Total time spent by all maps in occupied slots (ms)=4167
+                Total time spent by all reduces in occupied slots (ms)=4855
+                Total time spent by all map tasks (ms)=4167
+                Total time spent by all reduce tasks (ms)=4855
+                Total vcore-milliseconds taken by all map tasks=4167
+                Total vcore-milliseconds taken by all reduce tasks=4855
+                Total megabyte-milliseconds taken by all map tasks=4267008
+                Total megabyte-milliseconds taken by all reduce tasks=4971520
+        Map-Reduce Framework
+                Map input records=1
+                Map output records=3
+                Map output bytes=28
+                Map output materialized bytes=40
+                Input split bytes=106
+                Combine input records=3
+                Combine output records=3
+                Reduce input groups=3
+                Reduce shuffle bytes=40
+                Reduce input records=3
+                Reduce output records=3
+                Spilled Records=6
+                Shuffled Maps =1
+                Failed Shuffles=0
+                Merged Map outputs=1
+                GC time elapsed (ms)=258
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+                Total committed heap usage (bytes)=672661504
+        Shuffle Errors
+                BAD_ID=0
+                CONNECTION=0
+                IO_ERROR=0
+                WRONG_LENGTH=0
+                WRONG_MAP=0
+                WRONG_REDUCE=0
+        File Input Format Counters
+                Bytes Read=15
+        File Output Format Counters
+                Bytes Written=22
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -cat /lab2/output_wc/part-r-00000
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+123     1
+Lorem   1
+ipsum   1
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\mapred_code\hadoop-trigrams\target\hadoop-trigrams-1.0-SNAPSHOT.jar ru.vabd.trigrams.TrigramCount /lab2/input /lab2/output_java
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+26/12/04 20:08:20 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:08:20 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0002
+26/12/04 20:08:21 INFO input.FileInputFormat: Total input files to process : 1
+26/12/04 20:08:21 INFO mapreduce.JobSubmitter: number of splits:1
+26/12/04 20:08:21 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0002
+26/12/04 20:08:21 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/04 20:08:21 INFO conf.Configuration: resource-types.xml not found
+26/12/04 20:08:21 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/04 20:08:21 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0002
+26/12/04 20:08:21 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0002/
+26/12/04 20:08:21 INFO mapreduce.Job: Running job: job_1796398039728_0002
+26/12/04 20:08:30 INFO mapreduce.Job: Job job_1796398039728_0002 running in uber mode : false
+26/12/04 20:08:30 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/04 20:08:39 INFO mapreduce.Job:  map 100% reduce 0%
+26/12/04 20:08:45 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/04 20:08:46 INFO mapreduce.Job: Job job_1796398039728_0002 completed successfully
+26/12/04 20:08:46 INFO mapreduce.Job: Counters: 50
+        File System Counters
+                FILE: Number of bytes read=66
+                FILE: Number of bytes written=472995
+                FILE: Number of read operations=0
+                FILE: Number of large read operations=0
+                FILE: Number of write operations=0
+                HDFS: Number of bytes read=121
+                HDFS: Number of bytes written=36
+                HDFS: Number of read operations=8
+                HDFS: Number of large read operations=0
+                HDFS: Number of write operations=2
+                HDFS: Number of bytes read erasure-coded=0
+        Job Counters
+                Launched map tasks=1
+                Launched reduce tasks=1
+                Data-local map tasks=1
+                Total time spent by all maps in occupied slots (ms)=5563
+                Total time spent by all reduces in occupied slots (ms)=4677
+                Total time spent by all map tasks (ms)=5563
+                Total time spent by all reduce tasks (ms)=4677
+                Total vcore-milliseconds taken by all map tasks=5563
+                Total vcore-milliseconds taken by all reduce tasks=4677
+                Total megabyte-milliseconds taken by all map tasks=5696512
+                Total megabyte-milliseconds taken by all reduce tasks=4789248
+        Map-Reduce Framework
+                Map input records=1
+                Map output records=6
+                Map output bytes=48
+                Map output materialized bytes=66
+                Input split bytes=106
+                Combine input records=6
+                Combine output records=6
+                Reduce input groups=6
+                Reduce shuffle bytes=66
+                Reduce input records=6
+                Reduce output records=6
+                Spilled Records=12
+                Shuffled Maps =1
+                Failed Shuffles=0
+                Merged Map outputs=1
+                GC time elapsed (ms)=417
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+                Total committed heap usage (bytes)=675282944
+        Shuffle Errors
+                BAD_ID=0
+                CONNECTION=0
+                IO_ERROR=0
+                WRONG_LENGTH=0
+                WRONG_MAP=0
+                WRONG_REDUCE=0
+        File Input Format Counters
+                Bytes Read=15
+        File Output Format Counters
+                Bytes Written=36
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -cat /lab2/output_java/part-r-00000
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+IPS     1
+LOR     1
+ORE     1
+PSU     1
+REM     1
+SUM     1
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar ^
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+No Arguments Given!
+Usage: mapred streaming [options]
+Options:
+  dumptb <glob-pattern> Dumps all files that match the given pattern to
+                        standard output as typed bytes.
+  loadtb <path> Reads typed bytes from standard input and stores them in
+                a sequence file in the specified path
+  [streamjob] <args> Runs streaming job with given arguments
+PS D:\hdp\hadoop-3.2.2\bin>   -input /lab2/input ^
+-input : Имя "-input" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильность написания имени, а также наличие и правильность п
+ути, после чего повторите попытку.
+строка:1 знак:3
++   -input /lab2/input ^
++   ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-input:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS D:\hdp\hadoop-3.2.2\bin>   -output /lab2/output_python ^
+-output : Имя "-output" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильность написания имени, а также наличие и правильность
+ пути, после чего повторите попытку.
+строка:1 знак:3
++   -output /lab2/output_python ^
++   ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-output:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS D:\hdp\hadoop-3.2.2\bin>   -mapper "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\mapper.py" ^
+-mapper : Имя "-mapper" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильность написания имени, а также наличие и правильность
+ пути, после чего повторите попытку.
+строка:1 знак:3
++   -mapper "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D: ...
++   ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-mapper:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar ^
+>> -input /lab2/input ^
+>> -output /lab2/output_python ^
+>> -mapper "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\mapper.py" ^
+>> -reducer "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\reducer.py"
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+No Arguments Given!
+Usage: mapred streaming [options]
+Options:
+  dumptb <glob-pattern> Dumps all files that match the given pattern to
+                        standard output as typed bytes.
+  loadtb <path> Reads typed bytes from standard input and stores them in
+                a sequence file in the specified path
+  [streamjob] <args> Runs streaming job with given arguments
+-input : Имя "-input" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильность написания имени, а также наличие и правильность п
+ути, после чего повторите попытку.
+строка:2 знак:1
++ -input /lab2/input ^
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-input:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+-output : Имя "-output" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильность написания имени, а также наличие и правильность
+ пути, после чего повторите попытку.
+строка:3 знак:1
++ -output /lab2/output_python ^
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-output:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+-mapper : Имя "-mapper" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильность написания имени, а также наличие и правильность
+ пути, после чего повторите попытку.
+строка:4 знак:1
++ -mapper "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\m ...
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-mapper:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+-reducer : Имя "-reducer" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильность написания имени, а также наличие и правильнос
+ть пути, после чего повторите попытку.
+строка:5 знак:1
++ -reducer "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\ ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (-reducer:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar -input /lab2/input -output /lab2/output_python -mapper "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\mapper.py" -reducer "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\reducer.py"
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+packageJobJar: [/C:/Users/paval/AppData/Local/Temp/hadoop-unjar8740748557744423964/] [] C:\Users\paval\AppData\Local\Temp\streamjob889714801626742726.jar tmpDir=null
+26/12/04 20:21:04 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:21:04 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:21:05 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0003
+26/12/04 20:21:05 INFO mapred.FileInputFormat: Total input files to process : 1
+26/12/04 20:21:05 INFO mapreduce.JobSubmitter: number of splits:3
+26/12/04 20:21:05 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0003
+26/12/04 20:21:05 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/04 20:21:06 INFO conf.Configuration: resource-types.xml not found
+26/12/04 20:21:06 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/04 20:21:06 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0003
+26/12/04 20:21:06 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0003/
+26/12/04 20:21:06 INFO mapreduce.Job: Running job: job_1796398039728_0003
+26/12/04 20:21:19 INFO mapreduce.Job: Job job_1796398039728_0003 running in uber mode : false
+26/12/04 20:21:19 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/04 20:21:28 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000000_0, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:29 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000001_0, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:29 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000002_0, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:37 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000000_1, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:38 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000001_1, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:39 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000002_1, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:44 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000000_2, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:45 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000001_2, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:46 INFO mapreduce.Job: Task Id : attempt_1796398039728_0003_m_000002_2, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:21:52 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/04 20:21:52 INFO mapreduce.Job: Job job_1796398039728_0003 failed with state FAILED due to: Task failed task_1796398039728_0003_m_000000
+Job failed as tasks failed. failedMaps:1 failedReduces:0 killedMaps:0 killedReduces: 0
+
+26/12/04 20:21:52 INFO mapreduce.Job: Counters: 14
+        Job Counters
+                Failed map tasks=10
+                Killed map tasks=2
+                Killed reduce tasks=1
+                Launched map tasks=12
+                Other local map tasks=9
+                Data-local map tasks=3
+                Total time spent by all maps in occupied slots (ms)=72924
+                Total time spent by all reduces in occupied slots (ms)=0
+                Total time spent by all map tasks (ms)=72924
+                Total vcore-milliseconds taken by all map tasks=72924
+                Total megabyte-milliseconds taken by all map tasks=74674176
+        Map-Reduce Framework
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+26/12/04 20:21:52 ERROR streaming.StreamJob: Job not successful!
+Streaming Command Failed!
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar -input /lab2/input -output /lab2/output_python -mapper "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\mapper.py" -reducer "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\reducer.py"
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+packageJobJar: [/C:/Users/paval/AppData/Local/Temp/hadoop-unjar8212948604967517689/] [] C:\Users\paval\AppData\Local\Temp\streamjob6080313150886843213.jar tmpDir=null
+26/12/04 20:22:43 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:22:44 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:22:44 ERROR streaming.StreamJob: Error Launching job : Output directory hdfs://localhost:9000/lab2/output_python already exists
+Streaming Command Failed!
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -rm -r /lab2/output_python
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Deleted /lab2/output_python
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar -input /lab2/input -output /lab2/output_python -mapper "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\mapper.py" -reducer "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe D:\mapred_code\python_trigrams\reducer.py"
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+packageJobJar: [/C:/Users/paval/AppData/Local/Temp/hadoop-unjar428269842392887249/] [] C:\Users\paval\AppData\Local\Temp\streamjob4515598882972575203.jar tmpDir=null
+26/12/04 20:23:23 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:23:23 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:23:23 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0004
+26/12/04 20:23:24 INFO mapred.FileInputFormat: Total input files to process : 1
+26/12/04 20:23:24 INFO mapreduce.JobSubmitter: number of splits:3
+26/12/04 20:23:24 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0004
+26/12/04 20:23:24 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/04 20:23:24 INFO conf.Configuration: resource-types.xml not found
+26/12/04 20:23:24 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/04 20:23:25 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0004
+26/12/04 20:23:25 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0004/
+26/12/04 20:23:25 INFO mapreduce.Job: Running job: job_1796398039728_0004
+26/12/04 20:23:36 INFO mapreduce.Job: Job job_1796398039728_0004 running in uber mode : false
+26/12/04 20:23:36 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/04 20:23:44 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000000_0, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:23:44 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000002_0, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:23:44 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000001_0, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:23:52 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000000_1, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:23:53 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000002_1, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:23:54 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000001_1, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:23:59 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000000_2, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:24:01 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000002_2, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:24:02 INFO mapreduce.Job: Task Id : attempt_1796398039728_0004_m_000001_2, Status : FAILED
+Error: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapTask.runOldMapper(MapTask.java:462)
+        at org.apache.hadoop.mapred.MapTask.run(MapTask.java:349)
+        at org.apache.hadoop.mapred.YarnChild$2.run(YarnChild.java:174)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at javax.security.auth.Subject.doAs(Subject.java:422)
+        at org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1762)
+        at org.apache.hadoop.mapred.YarnChild.main(YarnChild.java:168)
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 10 more
+Caused by: java.lang.RuntimeException: Error in configuring object
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:113)
+        at org.apache.hadoop.util.ReflectionUtils.setConf(ReflectionUtils.java:79)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:157)
+        at org.apache.hadoop.util.ReflectionUtils.newInstance(ReflectionUtils.java:125)
+        at org.apache.hadoop.mapred.MapRunner.configure(MapRunner.java:38)
+        ... 15 more
+Caused by: java.lang.reflect.InvocationTargetException
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.apache.hadoop.util.ReflectionUtils.setJobConf(ReflectionUtils.java:110)
+        ... 19 more
+Caused by: java.lang.RuntimeException: configuration exception
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:222)
+        at org.apache.hadoop.streaming.PipeMapper.configure(PipeMapper.java:66)
+        ... 24 more
+Caused by: java.io.IOException: Cannot run program "D:\mapred_code\python_trigrams\.venv\Scripts\python.exe": CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1048)
+        at org.apache.hadoop.streaming.PipeMapRed.configure(PipeMapRed.java:209)
+        ... 25 more
+Caused by: java.io.IOException: CreateProcess error=2, Не удается найти указанный файл
+        at java.lang.ProcessImpl.create(Native Method)
+        at java.lang.ProcessImpl.<init>(ProcessImpl.java:386)
+        at java.lang.ProcessImpl.start(ProcessImpl.java:137)
+        at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
+        ... 26 more
+
+26/12/04 20:24:08 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/04 20:24:09 INFO mapreduce.Job: Job job_1796398039728_0004 failed with state FAILED due to: Task failed task_1796398039728_0004_m_000000
+Job failed as tasks failed. failedMaps:1 failedReduces:0 killedMaps:0 killedReduces: 0
+
+26/12/04 20:24:09 INFO mapreduce.Job: Counters: 14
+        Job Counters
+                Failed map tasks=10
+                Killed map tasks=2
+                Killed reduce tasks=1
+                Launched map tasks=12
+                Other local map tasks=9
+                Data-local map tasks=3
+                Total time spent by all maps in occupied slots (ms)=68594
+                Total time spent by all reduces in occupied slots (ms)=0
+                Total time spent by all map tasks (ms)=68594
+                Total vcore-milliseconds taken by all map tasks=68594
+                Total megabyte-milliseconds taken by all map tasks=70240256
+        Map-Reduce Framework
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+26/12/04 20:24:09 ERROR streaming.StreamJob: Job not successful!
+Streaming Command Failed!
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -rm -r -f /lab2/output_python
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Deleted /lab2/output_python
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar -input /lab2/input -output /lab2/output_python -mapper "D:\mapred_code\python-trigrams\.venv\Scripts\python.exe D:\mapred_code\python-trigrams\mapper.py" -reducer "D:\mapred_code\python-trigrams\.venv\Scripts\python.exe D:\mapred_code\python-trigrams\reducer.py"
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+packageJobJar: [/C:/Users/paval/AppData/Local/Temp/hadoop-unjar3192380646923072705/] [] C:\Users\paval\AppData\Local\Temp\streamjob4578187293375642400.jar tmpDir=null
+26/12/04 20:25:33 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:25:33 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 20:25:33 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0005
+26/12/04 20:25:34 INFO mapred.FileInputFormat: Total input files to process : 1
+26/12/04 20:25:34 INFO mapreduce.JobSubmitter: number of splits:3
+26/12/04 20:25:34 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0005
+26/12/04 20:25:34 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/04 20:25:35 INFO conf.Configuration: resource-types.xml not found
+26/12/04 20:25:35 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/04 20:25:35 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0005
+26/12/04 20:25:35 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0005/
+26/12/04 20:25:35 INFO mapreduce.Job: Running job: job_1796398039728_0005
+26/12/04 20:25:46 INFO mapreduce.Job: Job job_1796398039728_0005 running in uber mode : false
+26/12/04 20:25:46 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/04 20:25:57 INFO mapreduce.Job:  map 100% reduce 0%
+26/12/04 20:26:05 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/04 20:26:05 INFO mapreduce.Job: Job job_1796398039728_0005 completed successfully
+26/12/04 20:26:05 INFO mapreduce.Job: Counters: 50
+        File System Counters
+                FILE: Number of bytes read=54
+                FILE: Number of bytes written=955237
+                FILE: Number of read operations=0
+                FILE: Number of large read operations=0
+                FILE: Number of write operations=0
+                HDFS: Number of bytes read=303
+                HDFS: Number of bytes written=36
+                HDFS: Number of read operations=14
+                HDFS: Number of large read operations=0
+                HDFS: Number of write operations=2
+                HDFS: Number of bytes read erasure-coded=0
+        Job Counters
+                Launched map tasks=3
+                Launched reduce tasks=1
+                Data-local map tasks=3
+                Total time spent by all maps in occupied slots (ms)=21144
+                Total time spent by all reduces in occupied slots (ms)=5517
+                Total time spent by all map tasks (ms)=21144
+                Total time spent by all reduce tasks (ms)=5517
+                Total vcore-milliseconds taken by all map tasks=21144
+                Total vcore-milliseconds taken by all reduce tasks=5517
+                Total megabyte-milliseconds taken by all map tasks=21651456
+                Total megabyte-milliseconds taken by all reduce tasks=5649408
+        Map-Reduce Framework
+                Map input records=1
+                Map output records=6
+                Map output bytes=36
+                Map output materialized bytes=66
+                Input split bytes=279
+                Combine input records=0
+                Combine output records=0
+                Reduce input groups=6
+                Reduce shuffle bytes=66
+                Reduce input records=6
+                Reduce output records=6
+                Spilled Records=12
+                Shuffled Maps =3
+                Failed Shuffles=0
+                Merged Map outputs=3
+                GC time elapsed (ms)=302
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+                Total committed heap usage (bytes)=1136656384
+        Shuffle Errors
+                BAD_ID=0
+                CONNECTION=0
+                IO_ERROR=0
+                WRONG_LENGTH=0
+                WRONG_MAP=0
+                WRONG_REDUCE=0
+        File Input Format Counters
+                Bytes Read=24
+        File Output Format Counters
+                Bytes Written=36
+26/12/04 20:26:05 INFO streaming.StreamJob: Output directory: /lab2/output_python
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -cat /lab2/output_python/part-00000
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+IPS     1
+LOR     1
+ORE     1
+PSU     1
+REM     1
+SUM     1
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/output_python_parquet
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 1 items
+-rw-r--r--   1 paval supergroup        772 2026-12-04 21:17 /lab2/output_python_parquet/trigrams_python.parquet
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\mapred_code\hadoop-trigrams\target\hadoop-trigrams-1.0-SNAPSHOT.jar ru.vabd.trigrams.TrigramCount /lab2/input /lab2/output_java_parquet
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+26/12/04 21:27:34 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/04 21:27:34 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0006
+26/12/04 21:27:35 INFO input.FileInputFormat: Total input files to process : 1
+26/12/04 21:27:35 INFO mapreduce.JobSubmitter: number of splits:1
+26/12/04 21:27:35 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0006
+26/12/04 21:27:35 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/04 21:27:35 INFO conf.Configuration: resource-types.xml not found
+26/12/04 21:27:35 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/04 21:27:35 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0006
+26/12/04 21:27:35 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0006/
+26/12/04 21:27:35 INFO mapreduce.Job: Running job: job_1796398039728_0006
+26/12/04 21:28:05 INFO mapreduce.Job: Job job_1796398039728_0006 running in uber mode : false
+26/12/04 21:28:05 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/04 21:28:31 INFO mapreduce.Job:  map 100% reduce 0%
+26/12/04 21:29:00 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/04 21:29:01 INFO mapreduce.Job: Job job_1796398039728_0006 completed successfully
+26/12/04 21:29:01 INFO mapreduce.Job: Counters: 50
+        File System Counters
+                FILE: Number of bytes read=66
+                FILE: Number of bytes written=473945
+                FILE: Number of read operations=0
+                FILE: Number of large read operations=0
+                FILE: Number of write operations=0
+                HDFS: Number of bytes read=121
+                HDFS: Number of bytes written=528
+                HDFS: Number of read operations=8
+                HDFS: Number of large read operations=0
+                HDFS: Number of write operations=2
+                HDFS: Number of bytes read erasure-coded=0
+        Job Counters
+                Launched map tasks=1
+                Launched reduce tasks=1
+                Data-local map tasks=1
+                Total time spent by all maps in occupied slots (ms)=23535
+                Total time spent by all reduces in occupied slots (ms)=26423
+                Total time spent by all map tasks (ms)=23535
+                Total time spent by all reduce tasks (ms)=26423
+                Total vcore-milliseconds taken by all map tasks=23535
+                Total vcore-milliseconds taken by all reduce tasks=26423
+                Total megabyte-milliseconds taken by all map tasks=24099840
+                Total megabyte-milliseconds taken by all reduce tasks=27057152
+        Map-Reduce Framework
+                Map input records=1
+                Map output records=6
+                Map output bytes=48
+                Map output materialized bytes=66
+                Input split bytes=106
+                Combine input records=6
+                Combine output records=6
+                Reduce input groups=6
+                Reduce shuffle bytes=66
+                Reduce input records=6
+                Reduce output records=6
+                Spilled Records=12
+                Shuffled Maps =1
+                Failed Shuffles=0
+                Merged Map outputs=1
+                GC time elapsed (ms)=336
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+                Total committed heap usage (bytes)=839385088
+        Shuffle Errors
+                BAD_ID=0
+                CONNECTION=0
+                IO_ERROR=0
+                WRONG_LENGTH=0
+                WRONG_MAP=0
+                WRONG_REDUCE=0
+        File Input Format Counters
+                Bytes Read=15
+        File Output Format Counters
+                Bytes Written=528
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/output_java_parquet
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 4 items
+-rw-r--r--   1 paval supergroup          0 2026-12-04 21:28 /lab2/output_java_parquet/_SUCCESS
+-rw-r--r--   1 paval supergroup        181 2026-12-04 21:28 /lab2/output_java_parquet/_common_metadata
+-rw-r--r--   1 paval supergroup        394 2026-12-04 21:28 /lab2/output_java_parquet/_metadata
+-rw-r--r--   1 paval supergroup        528 2026-12-04 21:28 /lab2/output_java_parquet/part-r-00000.parquet
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\mapred_code\hadoop-trigrams\target\hadoop-trigrams-1.0-SNAPSHOT.jar ru.vabd.trigrams.TrigramCount /lab2/input /lab2/output_java_tmp
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+26/12/05 02:39:59 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/05 02:39:59 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0007
+26/12/05 02:40:00 INFO input.FileInputFormat: Total input files to process : 1
+26/12/05 02:40:00 INFO mapreduce.JobSubmitter: number of splits:1
+26/12/05 02:40:01 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0007
+26/12/05 02:40:01 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/05 02:40:01 INFO conf.Configuration: resource-types.xml not found
+26/12/05 02:40:01 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/05 02:40:01 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0007
+26/12/05 02:40:01 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0007/
+26/12/05 02:40:01 INFO mapreduce.Job: Running job: job_1796398039728_0007
+26/12/05 02:40:30 INFO mapreduce.Job: Job job_1796398039728_0007 running in uber mode : false
+26/12/05 02:40:30 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/05 02:40:56 INFO mapreduce.Job:  map 100% reduce 0%
+26/12/05 02:41:23 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/05 02:41:23 INFO mapreduce.Job: Job job_1796398039728_0007 completed successfully
+26/12/05 02:41:23 INFO mapreduce.Job: Counters: 50
+        File System Counters
+                FILE: Number of bytes read=66
+                FILE: Number of bytes written=473937
+                FILE: Number of read operations=0
+                FILE: Number of large read operations=0
+                FILE: Number of write operations=0
+                HDFS: Number of bytes read=121
+                HDFS: Number of bytes written=528
+                HDFS: Number of read operations=8
+                HDFS: Number of large read operations=0
+                HDFS: Number of write operations=2
+                HDFS: Number of bytes read erasure-coded=0
+        Job Counters
+                Launched map tasks=1
+                Launched reduce tasks=1
+                Data-local map tasks=1
+                Total time spent by all maps in occupied slots (ms)=23607
+                Total time spent by all reduces in occupied slots (ms)=24754
+                Total time spent by all map tasks (ms)=23607
+                Total time spent by all reduce tasks (ms)=24754
+                Total vcore-milliseconds taken by all map tasks=23607
+                Total vcore-milliseconds taken by all reduce tasks=24754
+                Total megabyte-milliseconds taken by all map tasks=24173568
+                Total megabyte-milliseconds taken by all reduce tasks=25348096
+        Map-Reduce Framework
+                Map input records=1
+                Map output records=6
+                Map output bytes=48
+                Map output materialized bytes=66
+                Input split bytes=106
+                Combine input records=6
+                Combine output records=6
+                Reduce input groups=6
+                Reduce shuffle bytes=66
+                Reduce input records=6
+                Reduce output records=6
+                Spilled Records=12
+                Shuffled Maps =1
+                Failed Shuffles=0
+                Merged Map outputs=1
+                GC time elapsed (ms)=183
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+                Total committed heap usage (bytes)=648019968
+        Shuffle Errors
+                BAD_ID=0
+                CONNECTION=0
+                IO_ERROR=0
+                WRONG_LENGTH=0
+                WRONG_MAP=0
+                WRONG_REDUCE=0
+        File Input Format Counters
+                Bytes Read=15
+        File Output Format Counters
+                Bytes Written=528
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/output_java_parquet
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 4 items
+-rw-r--r--   1 paval supergroup          0 2026-12-04 21:28 /lab2/output_java_parquet/_SUCCESS
+-rw-r--r--   1 paval supergroup        181 2026-12-04 21:28 /lab2/output_java_parquet/_common_metadata
+-rw-r--r--   1 paval supergroup        394 2026-12-04 21:28 /lab2/output_java_parquet/_metadata
+-rw-r--r--   1 paval supergroup        528 2026-12-04 21:28 /lab2/output_java_parquet/part-r-00000.parquet
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 7 items
+drwxr-xr-x   - paval supergroup          0 2026-12-04 19:41 /lab2/input
+drwxr-xr-x   - paval supergroup          0 2026-12-04 20:08 /lab2/output_java
+drwxr-xr-x   - paval supergroup          0 2026-12-04 21:28 /lab2/output_java_parquet
+drwxr-xr-x   - paval supergroup          0 2026-12-05 02:41 /lab2/output_java_tmp
+drwxr-xr-x   - paval supergroup          0 2026-12-04 20:26 /lab2/output_python
+drwxr-xr-x   - paval supergroup          0 2026-12-04 21:17 /lab2/output_python_parquet
+drwxr-xr-x   - paval supergroup          0 2026-12-04 19:44 /lab2/output_wc
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/output_java_tmp
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 4 items
+-rw-r--r--   1 paval supergroup          0 2026-12-05 02:41 /lab2/output_java_tmp/_SUCCESS
+-rw-r--r--   1 paval supergroup        181 2026-12-05 02:41 /lab2/output_java_tmp/_common_metadata
+-rw-r--r--   1 paval supergroup        394 2026-12-05 02:41 /lab2/output_java_tmp/_metadata
+-rw-r--r--   1 paval supergroup        528 2026-12-05 02:41 /lab2/output_java_tmp/part-r-00000.parquet
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 7 items
+drwxr-xr-x   - paval supergroup          0 2026-12-04 19:41 /lab2/input
+drwxr-xr-x   - paval supergroup          0 2026-12-04 20:08 /lab2/output_java
+drwxr-xr-x   - paval supergroup          0 2026-12-04 21:28 /lab2/output_java_parquet
+drwxr-xr-x   - paval supergroup          0 2026-12-05 02:41 /lab2/output_java_tmp
+drwxr-xr-x   - paval supergroup          0 2026-12-04 20:26 /lab2/output_python
+drwxr-xr-x   - paval supergroup          0 2026-12-04 21:17 /lab2/output_python_parquet
+drwxr-xr-x   - paval supergroup          0 2026-12-04 19:44 /lab2/output_wc
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/output_python_parquet/
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 1 items
+-rw-r--r--   1 paval supergroup        772 2026-12-04 21:17 /lab2/output_python_parquet/trigrams_python.parquet
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/output_java_tmp
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 4 items
+-rw-r--r--   1 paval supergroup          0 2026-12-05 02:41 /lab2/output_java_tmp/_SUCCESS
+-rw-r--r--   1 paval supergroup        181 2026-12-05 02:41 /lab2/output_java_tmp/_common_metadata
+-rw-r--r--   1 paval supergroup        394 2026-12-05 02:41 /lab2/output_java_tmp/_metadata
+-rw-r--r--   1 paval supergroup        528 2026-12-05 02:41 /lab2/output_java_tmp/part-r-00000.parquet
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -rm -r /lab2/output_python
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Deleted /lab2/output_python
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar -input /lab2/input -output /lab2/output_python -file D:\mapred_code\python-trigrams\mapper.py -file D:\mapred_code\python-trigrams\reducer.py -mapper "D:\mapred_code\python-trigrams\.venv\Scripts\python.exe mapper.py" -reducer "D:\mapred_code\python-trigrams\.venv\Scripts\python.exe reducer.py"
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+26/12/05 03:19:43 WARN streaming.StreamJob: -file option is deprecated, please use generic option -files instead.
+File: file:/D:/mapred_code/python-trigrams/mapper.py is not readable.
+Try -help for more information
+Streaming Command Failed!
+PS D:\hdp\hadoop-3.2.2\bin> hadoop jar D:\hdp\hadoop-3.2.2\share\hadoop\tools\lib\hadoop-streaming-3.2.2.jar -input /lab2/input -output /lab2/output_python -mapper "D:\mapred_code\python-trigrams\.venv\Scripts\python.exe D:\mapred_code\python-trigrams\mapper.py" -reducer "D:\mapred_code\python-trigrams\.venv\Scripts\python.exe D:\mapred_code\python-trigrams\reducer.py"
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+packageJobJar: [/C:/Users/paval/AppData/Local/Temp/hadoop-unjar872080813094685574/] [] C:\Users\paval\AppData\Local\Temp\streamjob6092011790781932237.jar tmpDir=null
+26/12/05 03:21:58 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/05 03:21:58 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/05 03:21:59 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/paval/.staging/job_1796398039728_0008
+26/12/05 03:21:59 INFO mapred.FileInputFormat: Total input files to process : 1
+26/12/05 03:21:59 INFO mapreduce.JobSubmitter: number of splits:3
+26/12/05 03:21:59 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796398039728_0008
+26/12/05 03:21:59 INFO mapreduce.JobSubmitter: Executing with tokens: []
+26/12/05 03:21:59 INFO conf.Configuration: resource-types.xml not found
+26/12/05 03:21:59 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/05 03:21:59 INFO impl.YarnClientImpl: Submitted application application_1796398039728_0008
+26/12/05 03:21:59 INFO mapreduce.Job: The url to track the job: http://Pavel:8088/proxy/application_1796398039728_0008/
+26/12/05 03:21:59 INFO mapreduce.Job: Running job: job_1796398039728_0008
+26/12/05 03:22:27 INFO mapreduce.Job: Job job_1796398039728_0008 running in uber mode : false
+26/12/05 03:22:27 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/05 03:22:54 INFO mapreduce.Job:  map 100% reduce 0%
+26/12/05 03:23:19 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/05 03:23:19 INFO mapreduce.Job: Job job_1796398039728_0008 completed successfully
+26/12/05 03:23:20 INFO mapreduce.Job: Counters: 50
+        File System Counters
+                FILE: Number of bytes read=54
+                FILE: Number of bytes written=955237
+                FILE: Number of read operations=0
+                FILE: Number of large read operations=0
+                FILE: Number of write operations=0
+                HDFS: Number of bytes read=303
+                HDFS: Number of bytes written=36
+                HDFS: Number of read operations=14
+                HDFS: Number of large read operations=0
+                HDFS: Number of write operations=2
+                HDFS: Number of bytes read erasure-coded=0
+        Job Counters
+                Launched map tasks=3
+                Launched reduce tasks=1
+                Data-local map tasks=3
+                Total time spent by all maps in occupied slots (ms)=73366
+                Total time spent by all reduces in occupied slots (ms)=23154
+                Total time spent by all map tasks (ms)=73366
+                Total time spent by all reduce tasks (ms)=23154
+                Total vcore-milliseconds taken by all map tasks=73366
+                Total vcore-milliseconds taken by all reduce tasks=23154
+                Total megabyte-milliseconds taken by all map tasks=75126784
+                Total megabyte-milliseconds taken by all reduce tasks=23709696
+        Map-Reduce Framework
+                Map input records=1
+                Map output records=6
+                Map output bytes=36
+                Map output materialized bytes=66
+                Input split bytes=279
+                Combine input records=0
+                Combine output records=0
+                Reduce input groups=6
+                Reduce shuffle bytes=66
+                Reduce input records=6
+                Reduce output records=6
+                Spilled Records=12
+                Shuffled Maps =3
+                Failed Shuffles=0
+                Merged Map outputs=3
+                GC time elapsed (ms)=479
+                CPU time spent (ms)=0
+                Physical memory (bytes) snapshot=0
+                Virtual memory (bytes) snapshot=0
+                Total committed heap usage (bytes)=1469054976
+        Shuffle Errors
+                BAD_ID=0
+                CONNECTION=0
+                IO_ERROR=0
+                WRONG_LENGTH=0
+                WRONG_MAP=0
+                WRONG_REDUCE=0
+        File Input Format Counters
+                Bytes Read=24
+        File Output Format Counters
+                Bytes Written=36
+26/12/05 03:23:20 INFO streahdfs dfs -ls /lab2/
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 7 items
+drwxr-xr-x   - paval supergroup          0 2026-12-04 19:41 /lab2/input
+drwxr-xr-x   - paval supergroup          0 2026-12-04 20:08 /lab2/output_java
+drwxr-xr-x   - paval supergroup          0 2026-12-04 21:28 /lab2/output_java_parquet
+drwxr-xr-x   - paval supergroup          0 2026-12-05 02:41 /lab2/output_java_tmp
+drwxr-xr-x   - paval supergroup          0 2026-12-05 03:23 /lab2/output_python
+drwxr-xr-x   - paval supergroup          0 2026-12-04 21:17 /lab2/output_python_parquet
+drwxr-xr-x   - paval supergroup          0 2026-12-04 19:44 /lab2/output_wc
+PS D:\hdp\hadoop-3.2.2\bin> hdfs dfs -ls /lab2/output_python_parquet
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Found 1 items
+-rw-r--r--   1 paval supergroup        772 2026-12-04 21:17 /lab2/output_python_parquet/trigrams_python.parquet
+PS D:\hdp\hadoop-3.2.2\bin> ls
+
+
+    Каталог: D:\hdp\hadoop-3.2.2\bin
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        02.04.2025     22:23                false
+d-----        13.11.2026     18:57                orig
+-a----        29.05.2018      0:34         160127 container-executor
+-a----        29.05.2018      0:34           6488 hadoop
+-a----        29.05.2018      0:34           8514 hadoop.cmd
+-a----        13.11.2026     20:30          96256 hadoop.dll
+-a----        29.05.2018      0:34          17113 hadoop.exp
+-a----        29.05.2018      0:34          28808 hadoop.lib
+-a----        29.05.2018      0:34         486400 hadoop.pdb
+-a----        29.05.2018      0:34          12223 hdfs
+-a----        29.05.2018      0:34           7093 hdfs.cmd
+-a----        29.05.2018      0:34          60416 hdfs.dll
+-a----        29.05.2018      0:34           8939 hdfs.exp
+-a----        29.05.2018      0:34          15030 hdfs.lib
+-a----        29.05.2018      0:34         462848 hdfs.pdb
+-a----        29.05.2018      0:34         348186 hdfs_static.lib
+-a----        29.05.2018      0:34          94208 hdfs_static.pdb
+-a----        29.05.2018      0:34        1239386 libwinutils.lib
+-a----        29.05.2018      0:34           5953 mapred
+-a----        29.05.2018      0:34           6094 mapred.cmd
+-a----        03.01.2021     13:54          29184 oom-listener
+-a----        29.05.2018      0:34           1776 rcc
+-a----        29.05.2018      0:34         204075 test-container-executor
+-a----        13.11.2026     20:30         118784 winutils.exe
+-a----        29.05.2018      0:34         896000 winutils.pdb
+-a----        29.05.2018      0:34          13308 yarn
+-a----        29.05.2018      0:34          11054 yarn.cmd
+
+
+PS D:\hdp\hadoop-3.2.2\bin> cd ..
+PS D:\hdp\hadoop-3.2.2> cd .\sbin\
+PS D:\hdp\hadoop-3.2.2\sbin> ls
+
+
+    Каталог: D:\hdp\hadoop-3.2.2\sbin
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        13.11.2026     18:57                FederationStateStore
+-a----        03.01.2021     13:32           2756 distribute-exclude.sh
+-a----        03.01.2021     13:28           1983 hadoop-daemon.sh
+-a----        03.01.2021     13:28           2522 hadoop-daemons.sh
+-a----        03.01.2021     13:33           1542 httpfs.sh
+-a----        03.01.2021     13:29           1500 kms.sh
+-a----        03.01.2021     13:57           1841 mr-jobhistory-daemon.sh
+-a----        03.01.2021     13:32           2086 refresh-namenodes.sh
+-a----        03.01.2021     13:28           1779 start-all.cmd
+-a----        03.01.2021     13:28           2221 start-all.sh
+-a----        03.01.2021     13:32           1880 start-balancer.sh
+-a----        03.01.2021     13:32           1401 start-dfs.cmd
+-a----        03.01.2021     13:32           5170 start-dfs.sh
+-a----        03.01.2021     13:32           1793 start-secure-dns.sh
+-a----        03.01.2021     13:54           1571 start-yarn.cmd
+-a----        03.01.2021     13:54           3342 start-yarn.sh
+-a----        03.01.2021     13:28           1770 stop-all.cmd
+-a----        03.01.2021     13:28           2166 stop-all.sh
+-a----        03.01.2021     13:32           1783 stop-balancer.sh
+-a----        03.01.2021     13:32           1455 stop-dfs.cmd
+-a----        03.01.2021     13:32           3898 stop-dfs.sh
+-a----        03.01.2021     13:32           1756 stop-secure-dns.sh
+-a----        03.01.2021     13:54           1642 stop-yarn.cmd
+-a----        03.01.2021     13:54           3083 stop-yarn.sh
+-a----        03.01.2021     13:28           1982 workers.sh
+-a----        03.01.2021     13:54           1814 yarn-daemon.sh
+-a----        03.01.2021     13:54           2328 yarn-daemons.sh
+
+
+PS D:\hdp\hadoop-3.2.2\sbin> ./stop-all.cmd
+This script is Deprecated. Instead use stop-dfs.cmd and stop-yarn.cmd
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Ошибка: Не удается завершить процесс с идентификатором 24868.
+Причина: Отказано в доступе.
+Ошибка: Не удается завершить процесс с идентификатором 23964.
+Причина: Отказано в доступе.
+stopping yarn daemons
+"HADOOP_CLIENT_OPTS" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+Ошибка: Не удается завершить процесс с идентификатором 24528.
+Причина: Отказано в доступе.
+Ошибка: Не удается завершить процесс с идентификатором 11004.
+Причина: Отказано в доступе.
+
+Информация: Задачи, отвечающие заданным критериям, отсутствуют.
+PS D:\hdp\hadoop-3.2.2\sbin>
