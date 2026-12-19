@@ -108,6 +108,13 @@ class LogAnalyzer:
     def daily_event_counts(logs_df: DataFrame) -> DataFrame:
         """Запрос 1: посуточное количество событий по убыванию даты.
 
+        SELECT
+            CAST(event_time AS DATE) AS event_date,
+            COUNT(*) AS event_count
+        FROM logs
+        GROUP BY CAST(event_time AS DATE)
+        ORDER BY event_date DESC;
+
         Args:
             logs_df: Исходный DataFrame с логами.
 
@@ -126,6 +133,14 @@ class LogAnalyzer:
         logs_df: DataFrame, success_status: str
     ) -> DataFrame:
         """Запрос 2: количество неуспешных событий у каждого пользователя.
+
+        SELECT
+            user,
+            COUNT(*) AS failed_count
+        FROM logs
+        WHERE result != '<success_status>'
+        GROUP BY user
+        ORDER BY user ASC;
 
         Args:
             logs_df: Исходный DataFrame с логами.
@@ -147,6 +162,15 @@ class LogAnalyzer:
     ) -> DataFrame:
         """Запрос 3: число событий и время последнего события с заданной даты.
 
+        SELECT
+            user,
+            COUNT(*) AS event_count,
+            MAX(event_time) AS last_event_time
+        FROM logs
+        WHERE event_time >= TIMESTAMP '<since_date>'
+        GROUP BY user
+        ORDER BY user ASC;
+
         Args:
             logs_df: Исходный DataFrame с логами.
             since_date: Нижняя граница времени (YYYY-MM-DD HH:MM:SS).
@@ -167,6 +191,30 @@ class LogAnalyzer:
     @staticmethod
     def most_frequent_action_by_user(logs_df: DataFrame) -> DataFrame:
         """Запрос 4: наиболее часто выполняемое действие каждого пользователя.
+
+        WITH action_counts AS (
+            SELECT
+                user,
+                action,
+                COUNT(*) AS action_count
+            FROM logs
+            GROUP BY user, action
+        ),
+        ranked AS (
+            SELECT
+                user,
+                action,
+                action_count,
+                ROW_NUMBER() OVER (
+                    PARTITION BY user
+                    ORDER BY action_count DESC, action ASC
+                ) AS rank
+            FROM action_counts
+        )
+        SELECT user, action, action_count
+        FROM ranked
+        WHERE rank = 1
+        ORDER BY user ASC;
 
         Args:
             logs_df: Исходный DataFrame с логами.
