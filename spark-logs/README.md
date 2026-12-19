@@ -46,3 +46,6 @@ uv run .\src\analyze_logs.py
 ```
 
 Во время работы приложения трекер задач **Spark Web UI** доступен на `http://localhost:4040`, а монитор кластера **YARN** — на `http://localhost:8088`.
+
+Источники и на что ориентировался:
+https://docs.arenadata.io/ru/ADH/current/spark/architecture.html - Архитектура Spark  
